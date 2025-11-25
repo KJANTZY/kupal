@@ -1,2 +1,39 @@
-# kupal
-sabog
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>TATAGOS KABA</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">LUA</a></li>
+                <li><a href="#about">PANEL</a></li>
+              
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="LUA">
+        <h2>LUA</h2>
+        <p>PENDING</p>
+    </section>
+
+    <section id="PANEL">
+        <h2>SABOG PATI MAMAMO LUA </h2>
+        <p>PENDING.</p>
+    </section>
+
+
+
+    <footer>
+        <p>&copy; 2025 KRIS </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
